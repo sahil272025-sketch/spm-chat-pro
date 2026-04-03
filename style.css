@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: white;
+}
+
+#login {
+  text-align: center;
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+}
+
+button {
+  padding: 8px;
+  background: white;
+  color: black;
+  border: none;
+  margin: 2px;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 25%;
+  background: #111;
+  padding: 10px;
+}
+
+.sidebar div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.sidebar div:hover {
+  background: #222;
+}
+
+.chat {
+  width: 75%;
+  padding: 10px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+}
+
+#messages {
+  height: 70%;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.msg {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.me {
+  background: #0f0;
+  color: black;
+  text-align: right;
+}
+
+.other {
+  background: #333;
+}
+
+.input {
+  display: flex;
+}
+
+.input input {
+  flex: 1;
+}
