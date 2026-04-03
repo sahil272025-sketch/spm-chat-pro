@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SPM Messenger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+  <h2>SPM Messenger</h2>
+  <p>Owner: Sahil Gupta</p>
+  <input type="text" placeholder="Email">
+  <input type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- APP -->
+<div id="app" style="display:none;">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h3>SPM Chats</h3>
+    <div onclick="openChat('Rahul')">Rahul</div>
+    <div onclick="openChat('Aman')">Aman</div>
+
+    <hr>
+    <div onclick="showProfile()">👤 Profile</div>
+    <div onclick="showSettings()">⚙ Settings</div>
+    <div onclick="logout()">🚪 Logout</div>
+  </div>
+
+  <!-- CHAT AREA -->
+  <div class="chat">
+    <div class="topbar">
+      <span id="chatName">Select Chat</span>
+      <div>
+        <button>📞</button>
+        <button>🎥</button>
+      </div>
+    </div>
+
+    <div id="messages"></div>
+
+    <div class="input">
+      <input id="msg" placeholder="Type message">
+      <button onclick="sendMsg()">Send</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- PROFILE -->
+<div id="profile" style="display:none;">
+  <h2>Profile</h2>
+  <p>Name: User</p>
+  <button onclick="back()">Back</button>
+</div>
+
+<!-- SETTINGS -->
+<div id="settings" style="display:none;">
+  <h2>Settings</h2>
+  <p>Dark Mode Enabled</p>
+  <button onclick="back()">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
